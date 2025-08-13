@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocioSphere - A Mini Social App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <h1 class="logo">SocioSphere</h1>
+            <div class="nav-actions">
+                <button id="createPostBtn" class="create-post-btn">Create Post</button>
+                <div class="profile-icon">
+                    <span>A</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+       <main class="main-container">
+
+        <div id="post-feed" class="post-feed">
+        
+    </main>
+
+    <div id="createPostModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Create a New Post</h2>
+                <span class="close-btn">&times;</span>
+            </div>
+            <div class="modal-body">
+                <textarea id="postContent" placeholder="What's on your mind?"></textarea>
+                <button id="submitPostBtn" class="submit-post-btn">Post</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
